@@ -1,0 +1,101 @@
+[
+  {
+    "id": "df226435-05ce-4e8f-b181-0df555a76891",
+    "category": "فایل های نصبی",
+    "title": "SQL Server 2019 Enterprise Edition (x64 - سرور پرسرعت ایران)",
+    "version": "2019.Enterprise.x64",
+    "notes": "پکیج رسمی نصاب سپهریار Microsoft SQL Server 2019 Enterprise x64 (سرور پرسرعت داخلی - حجم ۱.۲۲ گیگابایت - رمز استخراج خودکار: soft98.ir - فیچرهای SQLEngine,Replication,DQ)",
+    "url": "https://dl2.soft98.ir/programing/Microsoft.SQL.Server.2019.Enterprise.x64.rar?1790685163",
+    "key": null,
+    "filename": null,
+    "created": 1795590486527
+  },
+  {
+    "id": "384d6b15-8320-4fd1-ae28-9d8a7419180b",
+    "category": "فایل های نصبی",
+    "title": "SQL Server 2019 Enterprise Edition (x64 - Direct ISO)",
+    "version": "2019.Enterprise.ISO",
+    "notes": "ایمیج مستقیم ISO نسخه Microsoft SQL Server 2019 Enterprise Edition (۶۴ بیتی - حجم ۱.۳۶ گیگابایت) بدون نیاز به استخراج RAR",
+    "url": "https://archive.org/download/en_sql_server_2019_enterprise_x64_dvd_5e1ecc6b/en_sql_server_2019_enterprise_x64_dvd_5e1ecc6b.iso",
+    "key": null,
+    "filename": null,
+    "created": 1795590486507
+  },
+  {
+    "id": "4a2c59fb-5508-45d7-a445-38af82b73086",
+    "category": "فایل های نصبی",
+    "title": "SQL Server 2014 Enterprise Edition (x64 - 64-Bit Full ISO)",
+    "version": "2014.Enterprise.x64",
+    "notes": "نسخه کامل و اصلی Microsoft SQL Server 2014 Enterprise Edition (۶۴ بیتی - حجم ۲.۴۸ گیگابایت) به همراه محیط Management Studio و سریال فعال‌سازی Enterprise (PID: 27HMJ-GH7P9-X2TTB-WPHQC-RG79R)",
+    "url": "https://archive.org/download/en_sql_server_2014_enterprise_edition_x64_dvd_3932700/en_sql_server_2014_enterprise_edition_x64_dvd_3932700.iso",
+    "key": null,
+    "filename": null,
+    "created": 1795590486484
+  },
+  {
+    "id": "11326dd9-97a3-4c8b-b0a6-d219659a64dc",
+    "category": "فایل های نصبی",
+    "title": "SQL Server 2014 Enterprise Edition (x86 - 32-Bit Full ISO)",
+    "version": "2014.Enterprise.x86",
+    "notes": "نسخه کامل و اصلی Microsoft SQL Server 2014 Enterprise Edition (۳۲ بیتی و سازگار با ۶۴ بیتی - حجم ۲.۰۳ گیگابایت) به همراه Management Studio و سریال Enterprise (PID: 27HMJ-GH7P9-X2TTB-WPHQC-RG79R)",
+    "url": "https://archive.org/download/en_sql_server_2014_enterprise_edition_x86_dvd_3932296/en_sql_server_2014_enterprise_edition_x86_dvd_3932296.iso",
+    "key": null,
+    "filename": null,
+    "created": 1795590486464
+  },
+  {
+    "id": "1bc3c2c0-181f-4c2b-b133-d4a0cbcccbf4",
+    "category": "فایل های نصبی",
+    "title": "SQL Server Management Studio (SSMS 18.12.1 x64)",
+    "version": "18.12.1",
+    "notes": "ابزار مدیریت گرافیکی پایگاه داده SQL Server Management Studio نسخه ۶۴ بیتی (سرور پرسرعت داخلی - حجم ۶۹۵ مگابایت - رمز: soft98.ir)",
+    "url": "https://dl2.soft98.ir/programing/SQL.Server.Management.Studio.18.12.1.x64.rar?1789719194",
+    "key": null,
+    "filename": null,
+    "created": 1795590486429
+  },
+  {
+    "id": "984da942-f69e-4c59-b503-d8adfa0c72a1",
+    "category": "سامانه مودیان",
+    "title": "سامانه مودیان مالیاتی (SepandYar TaxGov)",
+    "version": "1405.08.27",
+    "notes": "بسته به‌روزرسانی کارپوشه سامانه مودیان و ارسال صورتحساب الکترونیکی ۲۷ آبان ۱۴۰۵",
+    "url": "https://s21.uupload.ir/files/saketyazdigmailcom/TaxGov/TaxGov%20Update%2014050827.rar",
+    "key": null,
+    "filename": null,
+    "created": 1795415042311
+  },
+  {
+    "id": "d1e67261-40f1-49d7-811e-be42cf4b5543",
+    "category": "رستورانی",
+    "title": "سیستم مکانیزه رستوران و فست‌فود (SepandResturan)",
+    "version": "1405.08.27",
+    "notes": "نسخه به‌روزرسانی سیستم سفارش‌گیری و رستوران ۲۷ آبان ۱۴۰۵",
+    "url": "https://s41.uupload.ir/files/saketyazdigmailcom/Resturan/Resturant_1405-08-27_08-41.rar",
+    "key": null,
+    "filename": null,
+    "created": 1795415042286
+  },
+  {
+    "id": "f7d9eaad-67a9-4122-a9f1-bba92c83a215",
+    "category": "فروشگاهی",
+    "title": "صندوق مکانیزه فروشگاهی (ClientSepand)",
+    "version": "1405.08.27",
+    "notes": "نسخه به‌روزرسانی نرم‌افزار صندوق فروشگاهی ClientSepand ۲۷ آبان ۱۴۰۵",
+    "url": "https://s13.uupload.ir/files/saketyazdigmailcom/ClientSepand/ClientSepand_1405-08-27_08-40.rar",
+    "key": null,
+    "filename": null,
+    "created": 1795415042264
+  },
+  {
+    "id": "15834190-b783-426a-94df-27ca856a67e3",
+    "category": "بازرگانی",
+    "title": "حسابداری و انبارداری بازرگانی (Hesabdari)",
+    "version": "1405.08.27",
+    "notes": "نسخه به‌روزرسانی سیستم حسابداری و انبارداری بازرگانی ۲۷ آبان ۱۴۰۵",
+    "url": "https://s41.uupload.ir/files/saketyazdigmailcom/Bazargani/Hesabdari_1405-08-27_08-40.rar",
+    "key": null,
+    "filename": null,
+    "created": 1795415042214
+  }
+]
